@@ -1,0 +1,106 @@
+# PROGRESSION
+
+Format : [fait/à faire] TACHE	Durée (en minutes; remplacer les ??)
+
+Vous pouvez ajouter vos propres tâches si vous le jugez utile
+(p.ex. décomposition plus fine).
+
+[V] créer le JOURNAL                                    	 1
+[ ] lire complètement le descriptif général                  	??
+[ ] s'inscrire en binôme                                      	??
+[ ] fusionner les deux projets (y compris les fichiers JOURNAL)	??
+[V] Makefile                                               	??
+[ ] Vecteur finis (pleinement opérationnels et testés)  	??
+[ ] fichier REPONSES                                         	??
+[ ] Particules simples                                         	??
+[ ] Obstacles                                           	??
+[ ] Dessinable + SupportADessin                                	??
+[ ] System                                                	??
+[ ] exerciceP9 (simulation textuelle)                         	??
+[ ] Graphisme : cadre général (reprise des exemples tuto)    	??
+[ ] Graphisme : adaptation à ce projet spécifique           	??
+[ ] Particules diverses                                        	??
+[ ] Amélioration du modèle                                     	??
+[ ] Meilleurs voisinages                                     	??
+[ ] fichier CONCEPTION                                         	??
+[ ] fichier README                                        	??
+[ ] fichier NOMS                                        	??
+[ ] rendu !                                             	??
+
+======================================================================
+# A FAIRE (PROCHAINE ETAPE)
+
+Mettez ici ce que vous pensez devoir être la ou les 2 prochaines étapes
+pour chacun. Par exemple :
+
+Axelle: 
+Lauriane: s'inscrire, faire cmake ??
+
+======================================================================
+# SUIVI
+
+## Semaine 2 :
+
+décrire ici ce que vous avez fait en semaine 2
+
+Temps passé : xx min <<--- éditez chaque semaine le temps total passé par les deux sur le projet
+
+--------------------------------------------------
+## Semaine 3 :
+
+fini les vecteurs
+makefile
+
+Temps passé :  min
+
+--------------------------------------------------
+## Semaine 4 :
+
+
+
+Temps passé :  min
+
+--------------------------------------------------
+## Semaine 5 :
+
+
+
+Temps passé :  min
+
+--------------------------------------------------
+## Semaine 6 :
+
+
+
+Temps passé :  min
+
+--------------------------------------------------
+## Semaine 7 :
+
+
+
+Temps passé :  min
+
+--------------------------------------------------
+## Semaine 8
+Exercice P8: objets dessinables et SupportADessin
+
+
+Temps passé : 240 min
+
+--------------------------------------------------
+## Semaine 9 :
+
+
+
+Temps passé :  min
+
+--------------------------------------------------
+## Semaine 10 :
+
+
+
+Temps passé :  min
+
+--------------------------------------------------
+## Semaine 11 :

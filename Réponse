@@ -1,0 +1,13 @@
+[Question P4.1] non, car le constructeur de copie généré automatiquement par le compilateur fait exactement ce qu'on veut, comme on a que trois attributs de type double
+[Question P4.2] a)on ne devrait pas modifier les attributs, on peut construire un vecteur à partir de coordonnées sphériques et convertir en interne vers les coordonnées cartésiennes
+				b)on aurait deux fois le même constructeur car que soit en coordonnées cartésiennes ou sphériques le constructeur prend trois double comme arguments, 
+				et donc le compilateur ne peut pas savoir lequel appeler.
+[Question P4.3] les opérateur ==. != et cout <<
+
+[Question P6.1] on propose de créer une classe ObjetPhysique dont les obstacles et les particules sont des sous-classe. On a choisi de faire ainsi car les particules et
+				les obstacles ont tous deux besoin d'une position et interragissent entre eux avec une force qui differe que d'un facteur 2
+[Question P8.1] La méthode dessine_sur est une méthode virtuelle pure parce qu'on veut du polymorphisme ( cahque objet dessinable doit pouvoir être dessiné de façon spécifique à sa propre nature)
+				Elle est pure car c'est uniquement les sous-classe qui peuvent être dessiner, un objet "dessinable en général" n'a pas de sens physique
+
+
+

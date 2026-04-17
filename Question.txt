@@ -1,0 +1,10 @@
+P4
+
+Est ce qu'on doit mettre les valeur par defaut dans la définition du constructeurs de vecteurs dans .cc ? NON
+//remarque sur le code
+	bool compare(const Vecteur3D& v1, double precision = 1e-10) const; // attention la valeur par défaut se met uniquement dans le .h et pas dans le .cc
+- estce que pour l'operateur ont est obligé de mettre les getX ??
+
+Remarque : lancer dans le terminal 
+			1) make
+			2) ./testVecteur3D
